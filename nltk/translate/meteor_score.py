@@ -521,6 +521,10 @@ class METEOR(MetricI):
     def _corpus_score(self, list_of_references, hypotheses):
         totals = [0, 0, 0, 0]
         for references, hypothesis in zip(list_of_references, hypotheses):
+            # Reuse one-shot token iterables for every reference. Leave strings
+            # intact so _generate_enums retains its pre-tokenized input check.
+            if not isinstance(hypothesis, str):
+                hypothesis = list(hypothesis)
             best, best_score = None, None
             for reference in references:
                 statistics = _meteor_statistics(

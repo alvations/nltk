@@ -374,6 +374,7 @@
 - Tamir Bennatan <https://github.com/tamirbennatan>
 - Daniel Kleine <https://github.com/d-kleine>
 - purificant <https://github.com/purificant>
+- Harshit Upadhyay <https://github.com/Harshit-2118>
 
 ## Others whose work we've taken and included in NLTK, but who didn't directly contribute it:
 
